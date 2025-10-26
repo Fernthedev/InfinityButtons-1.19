@@ -1,6 +1,6 @@
 
 modLoader="javafml"
-loaderVersion="[49,)"
+loaderVersion="${loader_version_range}" #mandatory
 license="GNU LGPL 3.0"
 displayURL="https://teamdiopside.nl/projects/infinitybuttons"
 issueTrackerURL="https://github.com/TeamDiopside/InfinityButtons/issues"
@@ -12,16 +12,21 @@ logoFile="icon.png"
 authors="LarsMans, curryducker"
 description='''A mod which adds new exciting buttons!'''
 
+[[mixins]]
+config="infinitybuttons-common.mixins.json"
+[[mixins]]
+config="infinitybuttons.mixins.json"
+
 [[dependencies.infinitybuttons]]
-   modId="forge"
-   mandatory=true
-   versionRange="[49,)"
+   modId="neoforge"
+   type="required" #mandatory
+   versionRange="[${neo_version},)" #mandatory
    ordering="NONE"
    side="BOTH"
 [[dependencies.infinitybuttons]]
    modId="minecraft"
-   mandatory=true
-   versionRange="[1.20.2,)"
+   type="required" #mandatory
+   versionRange="[1.21,)"
    ordering="NONE"
    side="BOTH"
 [[dependencies.infinitybuttons]]
